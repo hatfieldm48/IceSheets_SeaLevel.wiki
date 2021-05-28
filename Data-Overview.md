@@ -3,3 +3,4 @@ Please Note, the majority of the research used for this repository originated fr
 ### Ice Bridge Dataset
 
 homepage: https://icebridge.gsfc.nasa.gov/
+map view of datasets: https://nsidc.org/icebridge/portal/map
