@@ -5,4 +5,4 @@ Please Note, the majority of the research used for this repository originated fr
 * homepage: https://icebridge.gsfc.nasa.gov/
 * map view of datasets: https://nsidc.org/icebridge/portal/map
 * collections of interest:
-    * LVIS L1A Geotagged Images V001
+    * LVIS L1A Geotagged Images V001, file_format: JPG
