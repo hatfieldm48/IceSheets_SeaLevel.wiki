@@ -10,5 +10,6 @@ Please Note, the majority of the research used for this repository originated fr
 ### Alaska Tidewater Glacier Terminus Positions, Version 1
 
 * homepage: https://nsidc.org/data/NSIDC-0634/versions/1
+* user guide: https://nsidc.org/data/NSIDC-0634/versions/1
 * initial collections for testing analysis:
     * Hoonah Glacier
